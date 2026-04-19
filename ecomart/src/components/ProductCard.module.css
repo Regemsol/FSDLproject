@@ -1,0 +1,134 @@
+.card {
+  background: white;
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  cursor: pointer;
+  transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s;
+}
+
+.card:hover {
+  border-color: var(--eco-400);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.imageWrap {
+  height: 140px;
+  background: var(--eco-50);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.emoji { font-size: 52px; }
+
+.ecoScore {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  font-size: 10px;
+  font-weight: 500;
+  padding: 2px 7px;
+  border-radius: 10px;
+}
+
+.scoreAPlus { background: var(--eco-400); color: white; }
+.scoreA { background: var(--eco-200); color: var(--eco-800); }
+.scoreBPlus { background: #fff3cd; color: #5a3e00; }
+.scoreB { background: #ffe0b2; color: #6d3400; }
+
+.wishBtn {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: white;
+  border: 0.5px solid var(--border);
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--text-secondary);
+  transition: all 0.15s;
+}
+
+.wishBtn:hover { border-color: var(--eco-400); color: var(--eco-600); }
+.wishlisted { color: #e53e3e !important; border-color: #e53e3e !important; }
+
+.info { padding: 12px; }
+
+.name {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.3;
+  margin-bottom: 3px;
+  color: var(--text-primary);
+}
+
+.brand {
+  font-size: 11px;
+  color: var(--text-secondary);
+  margin-bottom: 7px;
+}
+
+.certs {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.cert {
+  background: var(--eco-50);
+  color: var(--eco-800);
+  font-size: 9px;
+  font-weight: 500;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.priceWrap {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+}
+
+.price {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--eco-600);
+}
+
+.originalPrice {
+  font-size: 11px;
+  color: var(--text-hint);
+  text-decoration: line-through;
+}
+
+.addBtn {
+  background: none;
+  border: 1px solid var(--eco-400);
+  color: var(--eco-600);
+  border-radius: var(--radius-md);
+  width: 28px;
+  height: 28px;
+  font-size: 18px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s;
+}
+
+.addBtn:hover { background: var(--eco-400); color: white; }
